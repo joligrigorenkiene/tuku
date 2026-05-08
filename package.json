@@ -1,0 +1,15 @@
+{
+  "name": "watermark-gallery",
+  "version": "1.0.0",
+  "description": "A private image gallery with public watermarked share links and custom watermark text.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "sharp": "^0.34.4"
+  }
+}
