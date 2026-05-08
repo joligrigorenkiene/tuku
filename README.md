@@ -26,10 +26,6 @@ $env:COOKIE_SECRET='your-random-cookie-secret'
 npm start
 ```
 
-打开：`http://localhost:3000/admin`
-
-开发默认密码是 `admin123`，正式使用必须设置 `ADMIN_PASSWORD`。
-
 ## 部署建议
 
 - 原图保存在 `data/uploads`，不要把这个目录配置成静态公开目录。
